@@ -6,7 +6,7 @@
 | --- | --- |
 | Choose a collection for a lookup-heavy or memory-sensitive workload | [Celerity’s collection guide](https://github.com/marius-bughiu/Celerity#choosing-a-collection) |
 | Try a banner or rewarded ad in a .NET MAUI app | [Plugin.AdMob quick start](https://github.com/marius-bughiu/Plugin.AdMob#quick-start) |
-| See which UiPath activities take the most time | [Super Activities for UiPath](https://github.com/marius-bughiu/super-activities#quick-start) |
+| Track UiPath activity outcomes in App Insights | [Super Activities (NuGet 1.0.1)](https://github.com/marius-bughiu/super-activities/blob/main/docs/getting-started.md)<br>[Activity duration (source build)](https://github.com/marius-bughiu/super-activities#activity-duration) |
 
 [Start Debugging](https://startdebugging.net/) covers fixes and worked examples for .NET and Flutter. [Ooligo’s workflow library](https://ooligo.com/en/workflows/) has downloadable examples for operations teams.
 
